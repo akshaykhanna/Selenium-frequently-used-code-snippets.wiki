@@ -11,7 +11,7 @@
  1. Login to website 
  2. Open multiple webpages (for opening multiple orders in this case) with different instance of browser (i.e. with multiple objects of Webdriver)
  3. Open multiple webpages in **multiple tabs** and in same instance of browser (i.e. with single WebDriver object).
- 4. Take & save **screenshot **(both upper & lower part of webpage) of multiple webpages.
+ 4. Take & save **screenshot ** (both upper & lower part of webpage) of multiple webpages.
 
 _Selenium-server-standalone-2.53.0.jar_ is jar file required for using selenium & _chromedriver.exe_ is required if you are writing code for chrome browser.
 
